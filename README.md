@@ -2,23 +2,21 @@
 
 CPU, memory and GPU, live in your Mac's menu bar.
 
-![Alloy in the menu bar](docs/menubar.png)
+<p align="center">
+  <img src="docs/menubar-dropdown.png" alt="Alloy in the menu bar with its dropdown open" width="480">
+</p>
 
 On Windows I used NZXT CAM and HWiNFO64 to keep an eye on my hardware. When I moved to a Mac mini I couldn't find anything like them, so I built my own. Alloy sits in the menu bar and shows what your Mac is doing at a glance, without opening anything.
 
 ## What it does
 
 - **Menu-bar readouts.** CPU, memory and GPU in the menu bar. Pick what shows and in what order.
-- **Quick popover.** Click the readout for CPU, memory and GPU dials with temperatures.
+- **Dropdown.** Click the readout for CPU, memory and GPU dials with temperatures.
 - **Temperatures and fans.** CPU, GPU and SoC sensors, plus fan speed on Macs that have a fan.
 - **Alerts.** Optional notifications when CPU, memory, GPU or temperature stays high.
 - **Dashboard.** A full window with CPU, memory, GPU, disk, network and per-app usage, plus history from 1 minute to 24 hours.
 - **Themes.** Six built-in themes, light, dark or auto, and your own custom ones.
 - **CSV export.** Export your stored history as a CSV file.
-
-<p>
-  <img src="docs/popover.png" alt="Menu-bar popover" width="340">
-</p>
 
 ![Dashboard](docs/overview.png)
 
