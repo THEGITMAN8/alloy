@@ -32,3 +32,5 @@ On Windows I used NZXT CAM and HWiNFO64 to keep an eye on my hardware. When I mo
 3. Open Alloy. It shows up in your menu bar.
 
 Alloy is signed and notarized by Apple, so it opens without security warnings.
+
+Built by Josh Lyons.
