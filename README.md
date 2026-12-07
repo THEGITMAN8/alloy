@@ -3,7 +3,7 @@
 CPU, memory and GPU, live in your Mac's menu bar.
 
 <p align="center">
-  <img src="docs/menubar-dropdown.png" alt="Alloy in the menu bar with its dropdown open" width="480">
+  <img src="docs/menubar-dropdown.png" alt="Alloy in the menu bar with its dropdown open" width="330">
 </p>
 
 On Windows I used NZXT CAM and HWiNFO64 to keep an eye on my hardware. When I moved to a Mac mini I couldn't find anything like them, so I built my own. Alloy sits in the menu bar and shows what your Mac is doing at a glance, without opening anything.
