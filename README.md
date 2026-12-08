@@ -2,6 +2,8 @@
 
 CPU, memory and GPU, live in your Mac's menu bar.
 
+**[Download Alloy 3.7 for Mac](https://github.com/THEGITMAN8/alloy/releases/latest/download/Alloy-3.7.dmg)** (macOS 14 or later, Apple Silicon)
+
 <p align="center">
   <img src="docs/menubar-dropdown.png" alt="Alloy in the menu bar with its dropdown open" width="330">
 </p>
